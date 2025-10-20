@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>layout</title>
+    <style>
+     @media (max-width:767px){
+            .content{
+                display:grid;
+                grid-template-columns: 100%;
+            }
+        }
+        @media screen {
+       .header{
+        text-align:center;
+        border: 1px solid blue;
+        display:grid;
+        grid-template-columns: 100%;
+        background-color:yellow
+       }
+       .menu{
+        text-align: center;
+        display:grid;
+        grid-template-columns: 100%;
+        border: 1px solid red;
+       }
+       .content{
+        border:1px;
+        display:grid;
+        grid-template-columns: 20% 80%;
+        height:300px;
+       }
+       .col1{
+        border:1px solid red;
+        background-color: aqua;
+       }
+       .col2{
+        border: 1px solid blue;
+        display:grid;
+        grid-template-rows: 10% 90%;
+       }
+       .footer{
+        text-align: center;
+        border:1px solid blue;
+        display:grid;
+        grid-template-columns: 100%;
+        background-color: brown;
+       }
+       .row1{
+        text-align: left;
+        background-color: #F00;
+        line-height:0px;
+       }
+       .row2{
+        text-align: left;
+        background-color: plum;
+       }
+       .menu {
+            width: 488px;
+            height: 40px;
+            margin: auto;
+            background-color: #CCC;
+        }
+
+        .menu ul {
+            margin: 0;
+            padding: 0;
+        }
+
+        .menu li {
+            list-style: none;
+            float: left;
+        }
+
+        .menu ul li a {
+            text-decoration: none;
+            padding: 0 10px;
+            font-family: Arial;
+            color: #000;
+            font-size: 14px;
+            line-height: 50px;
+            display: block;
+        }
+
+        .menu ul li a:hover {
+            background-color: #333;
+            color: #FFF;
+            line-height: 48px;
+            border-bottom: 2px solid #F00;
+
+        }
+        .container{
+            border: 2px solid red;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <p>Welcome</p>
+        </div>
+    <div class="menu">
+         <ul>
+            <li><a href="trangchu.html">Home</a></li>
+            <li><a href="gioithieu.html">About Us</a></li>
+            <li><a href="2.2.2.html">Products</a></li>
+            <li><a href="DangKyThanhVien.html">FAQs</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            </ul>
+    </div>
+    <div class="content">
+        <div class="col1">
+        </div>
+        <div class="col2">
+           <div class="row1">
+            <p>Tiêu đề</p>
+           </div>
+           <div class="row2">
+            <p>Chi tiết</p>
+           </div>
+        </div>
+    </div>
+    <div class="footer">
+        <p>Bản quyền thuộc về thuthanh</p>
+    </div>
+    </div>
+</body>
+</html>

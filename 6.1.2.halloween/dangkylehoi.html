@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <style>
+    img {
+      width: 50px;
+    }
+
+    #toggle-music {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      padding: 10px 16px;
+      background: rgba(255, 255, 255, 0.7);
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="row navbar navbar-expand-lg bg-light">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><img src="/6.1.2.halloween/images/Iconcreme-Halloween-Bat.512.png"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="trangchu.html"><b>Trang chủ</b></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="lienhe.html">Liên hệ</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="dangkylehoi.html">Đăng ký</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="giohang.html">Giỏ hàng</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="container-fluid">
+    <div class="card ">
+      <div class="card-header">
+        <i class="bi-pencil-square"></i> ĐĂNG KÝ THAM GA LỄ HỘI
+      </div>
+      <form class="row g-3">
+        <div class="col-md-6">
+          <label for="inputHoten" class="form-label">Họ và tên</label>
+          <input type="text" class="form-control" id="inputMaNV" placeholder="Nhập họ và tên">
+        </div>
+        <div class="col-md-6">
+          <label for="inputSodth" class="form-label">Số điện thoại</label>
+          <input type="text" class="form-control" id="inputHoten" placeholder="Nhập số điện thoại">
+        </div>
+        <div class="col-6">
+          <label for="inputNoio" class="form-label">Bạn đang ở đâu</label>
+          <select id="inputNoio" class="form-select">
+            <option selected>Thành Phố Hồ Chí Minh</option>
+            <option>Hà Nội</option>
+            <option>Vĩnh Long</option>
+          </select>
+        </div>
+        <div class="col-6">
+          <label for="inputKhac" class="form-label">Nơi ở</label>
+          <input type="text" class="form-control" id="inputKhac"
+            placeholder="Hãy nhập nếu nơi bạn ở không có trong danh sách">
+        </div>
+        <div class="col-md-6">
+          <label for="inputMail" class="form-label">Email</label>
+          <input type="text" class="form-control" id="inputMail" placeholder="Nhập địa chỉ email của bạn">
+        </div>
+        <div class="col-md-12">
+          <label for="inputGhichu" class="form-label">Ghi chú</label>
+          <input type="text" class="form-control" id="inputGhichu" placeholder="Nhập ghi chú - nếu có ">
+        </div>
+        <div class="col-1">
+          <button type="submit" class="btn btn-primary"> <i class="bi bi-save"></i>Lưu</button>
+        </div>
+        <div class="col-6">
+          <button type="submit" style="background-color: red;" class="btn btn-primary"> <i class="bi bi-x-square"></i>
+            Huỷ</button>
+        </div>
+        <div class="card-footer text-body-secondary">
+          Vui lòng nhập đầy đủ thông tin
+        </div>
+      </form>
+    </div>
+    <button id="toggle-music" onclick="toggleMusic()">Phát nhạc</button>
+    <script>
+      const music = new Audio("images/di.mp3");
+      music.loop = true;
+
+      let isPlaying = false;
+
+      function toggleMusic() {
+        const btn = document.getElementById("toggle-music");
+        if (isPlaying) {
+          music.pause();
+          btn.textContent = "Phát nhạc";
+        } else {
+          music.play();
+          btn.textContent = "Tạm dừng";
+        }
+        isPlaying = !isPlaying;
+      }
+    </script>
+</body>
+
+</html>

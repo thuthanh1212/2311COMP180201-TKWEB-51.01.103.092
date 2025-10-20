@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <style>
+        .container1 {
+            display: grid;
+            grid-template-rows: 10% 20% 70%;
+            height: 100vh;
+        }
+
+        .container2 {
+            display: grid;
+            grid-template-columns: 50% 50%;
+            margin-top: 20px;
+        }
+
+        .row2 {
+            background-color: lightblue;
+            line-height: 100px;
+            text-align: center;
+        }
+
+        .container2 .right .anh {
+            display: flex;
+        }
+
+        img {
+            width: 100px;
+        }
+
+        .icon1 {
+            width: 50px;
+        }
+
+        #toggle-music {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            padding: 10px 16px;
+            background: rgba(255, 255, 255, 0.7);
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container1">
+        <div class="row1">
+
+            <nav class="row navbar navbar-expand-lg bg-light">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#"><img src="/6.1.2.halloween/images/Iconcreme-Halloween-Bat.512.png"
+                            class="icon1"></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="trangchu.html"><b>Trang chủ</b></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="lienhe.html">Liên hệ</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="dangkylehoi.html">Đăng ký</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="giohang.html" >Giỏ hàng</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <div class="row2">
+            <p>Tôi sẽ hỗ trợ bạn, hãy liên hệ với tôi thông qua các phương thức bên dưới</p>
+        </div>
+        <div class="container2">
+            <div class="left">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.156154447215!2d106.61369077408774!3d10.799349658772464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752bf0b37be8c7%3A0x34dab94c6df42606!2zNiBExrDGoW5nIFbEg24gRMawxqFuZywgU8ahbiBL4buzLCBUw6JuIFBow7osIEjhu5MgQ2jDrSBNaW5oIDcwMDAwMCwgVmlldG5hbQ!5e0!3m2!1sen!2s!4v1759764888025!5m2!1sen!2s"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="right">
+                <h3>Liên hệ </h3>
+                <p>Tên người hỗ trợ: Bùi Thanh Thư<br>Số điện thoại:0345841178<br>Email:thanhthubui032@gmail.com</p>
+                <div class="anh">
+                    <img src="/6.1.2.halloween/images/Pumpkin.ico">
+                    <img src="/6.1.2.halloween/images/Sea Monster.ico">
+                </div>
+            </div>
+        </div>
+    </div>
+    <button id="toggle-music" onclick="toggleMusic()">Phát nhạc</button>
+    <script>
+        const music = new Audio("images/di.mp3");
+        music.loop = true;
+
+        let isPlaying = false;
+
+        function toggleMusic() {
+            const btn = document.getElementById("toggle-music");
+            if (isPlaying) {
+                music.pause();
+                btn.textContent = "Phát nhạc";
+            } else {
+                music.play();
+                btn.textContent = "Tạm dừng";
+            }
+            isPlaying = !isPlaying;
+        }
+    </script>
+</body>
+
+</html>

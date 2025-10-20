@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>one</p>
+    <script type="text/javascript">document.write("<p>Hello</p>")</script>
+    <noscript>document.write("<p>Hello</p>")</noscript>
+    <script type="text/javascript">alert("error")</script>
+   <p> <a href=""onclick="alert("hi " ); return false;">click me</a></p>
+    <p>second</p>
+    <script type="text/javascript">
+        x=3+5*4;
+        console.log(x);
+    </script>
+    <script>
+        hoten=prompt("ten:");
+        alert("hello " + hoten);
+    </script>
+    <script type="text/javascript">
+        let sotien =parseFloat(prompt("tien goc"));
+        let n =parseFloat(prompt("sonam"));
+        let tongtien=sotien+n*4;
+        alert("so tien goc lan lai la: "+tongtien + " (triệu đồng)");
+    </script>
+    <script>
+        let year=parseInt(prompt("Moi nhap nam: "));
+        let isleapyear=false;
+        if (year%400==0){
+            isleapyear=true;
+        }
+        else{
+            if(year%4==0 && year%100!=0){
+                isleapyear=true;
+            }
+            else{
+                isleapyear=false;
+            }
+        }
+        if(isleapyear){
+            alert(year+" :năm nhuận");
+        }
+        else{
+            alert(year+" :năm không nhuận");
+        }
+    </script>
+    
+        <p>
+            Hello <b><span id="person"> HCMUE </span></b>there.
+            </p>
+    
+   <script type="text/javascript">
+    console.dir(document.getElementById('person'));
+    st=document.getElementById('person').innerHTML;
+    console.log("ST="+st);
+    alert('hi there'+st);
+    document.getElementById('person').innerHTML='HIENLTH';
+   </script>
+   <script>
+    function ok(){
+        let money=parseFloat(document.getElementById('sotien').value);
+        let lai=parseFloat(document.getElementById('laixuat').value);
+        let nam=parseFloat(document.getElementById('sonam').value);
+        let tam=money+nam*lai;
+        document.write(tam);
+    }
+   </script>
+   nhap so tien<input type="text" id="sotien" value=""><br>
+   nhap lai xuat<input type="text" id="laixuat" value=""><br>
+   nhap so nam<input type="text" id="sonam" value=""><br>
+   <button value="submit" onclick="ok">submt</button>
+   
+</body>
+</html>

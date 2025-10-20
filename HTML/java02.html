@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        function add() {
+            let num1 = parseInt(document.getElementById('num1').value);
+            let num2 = parseInt(document.getElementById('num2').value);
+            document.getElementById('result1').innerHTML = "result add: " + (num1 + num2);
+        }
+        function sub() {
+            let num1 = parseInt(document.getElementById('num1').value);
+            let num2 = parseInt(document.getElementById('num2').value);
+            document.getElementById('result1').innerHTML = "result subtraction: " + (num1 - num2);
+        }
+        function mul() {
+            let num1 = parseInt(document.getElementById('num1').value);
+            let num2 = parseInt(document.getElementById('num2').value);
+            document.getElementById('result1').innerHTML = "result multiplication: " + (num1 * num2);
+        }
+        function div() {
+            let num1 = parseInt(document.getElementById('num1').value);
+            let num2 = parseInt(document.getElementById('num2').value);
+            document.getElementById('result1').innerHTML = "result division: " + (num1 / num2);
+            if (num2 == 0) {
+                document.getElementById('result1').innerHTML = "error";
+            }
+            else {
+                document.getElementById('result1').innerHTML = "result division: " + (num1 / num2);
+            }
+        }
+    </script>
+    <h1> calculator</h1>
+    <input type="text" id="num1" value="">
+    <input type="text" id="num2" value="">
+    <br>
+    <button onclick="add()">Addition(+)</button>
+    <button onclick="sub()">subtraction(-)</button>
+    <button onclick="mul()">multiplication(*)</button>
+    <button onclick="div()">division(/)</button>
+    <div id="result1">
+
+    </div>
+    <script>
+        function show() {
+            let sp = document.getElementById('name').value;
+            switch (sp) {
+                case 'Ổi': document.getElementById('result').innerHTML = "20000 VNĐ/kg";
+                    break;
+                case 'Dưa hấu': document.getElementById('result').innerHTML = "30000 VNĐ/kg";
+                    break;
+                case 'Táo': document.getElementById('result').innerHTML = "40000 VNĐ/kg";
+                    break;
+                case 'Cam': document.getElementById('result').innerHTML = "25000 VNĐ/kg";
+                    break;
+                case 'Chôm chôm': document.getElementById('result').innerHTML = "15000 VNĐ/kg";
+                    break;
+                default: document.getElementById('result').innerHTML = "không có sản phẩm này";
+            }
+        }
+    </script>
+    <h1>Giá hoa quả</h1>
+    <input type="text" id="name" value="">
+    <button onclick="show()">Xem giá</button>
+    <div id="result">
+
+    </div>
+    <script>
+        function tinh() {
+            let ngay = document.getElementById('songay').value;
+            switch (ngay) {
+                case '1': document.getElementById('result2').innerHTML = "Tháng 1 có 31 ngày";
+                    break;
+                case '3': document.getElementById('result2').innerHTML = "Tháng 3 có 31 ngày";
+                    break;
+                case '5': document.getElementById('result2').innerHTML = "Tháng 5 có 31 ngày";
+                    break;
+                case '7': document.getElementById('result2').innerHTML = "Tháng 7 có 31 ngày";
+                    break;
+                case '8': document.getElementById('result2').innerHTML = "Tháng 8 có 31 ngày";
+                    break;
+                case '10': document.getElementById('result2').innerHTML = "Tháng 10 có 31 ngày";
+                    break;
+                case '12': document.getElementById('result2').innerHTML = "Tháng 12 có 31 ngày";
+                    break;
+                case '2': document.getElementById('result2').innerHTML = "Tháng 2 có 28 hoặc 29 ngày";
+                    break;
+                case '4': document.getElementById('result2').innerHTML = "Tháng 4 có 30 ngày";
+                    break;
+                case '6': document.getElementById('result2').innerHTML = "Tháng 6 có 30 ngày";
+                    break;
+                case '9': document.getElementById('result2').innerHTML = "Tháng 9 có 30 ngày";
+                    break;
+                case '11': document.getElementById('result2').innerHTML = "Tháng 11 có 30 ngày";
+                    break;
+                default: document.getElementById('result2').innerHTML = "không có tháng này";
+            }
+        }
+    </script>
+    <h2>Tính ngày tháng</h2>
+    <input type="text" id="songay" value="">
+    <button onclick="tinh()">Tính số ngày</button>
+    <div id="result2">
+
+    </div>
+    <p> có thể ghi case '1': case '2': case '3':</p>
+    <h2>Các sản phẩm: </h2>
+    <div id="chucnang">
+
+    </div>
+    <br>
+    <button onclick="add()">Thêm</button>
+    <button onclick="edit()">Sửa</button>
+    <button onclick="del()">Xoá</button>
+    <hr>
+    <script>
+        var product = ['bánh ', 'sữa  ', 'duong ', 'keo ', 'kem '];
+
+        function show() {
+            var s = '';
+            for (var i = 0; i < product.length; i++) {
+                s += (i + 1) + '. ' + product[i] + '<br>';
+            }
+            return s;
+        }
+        function add() {
+            var spmoi = prompt("Nhập vào sản phẩm mới:");
+            if (spmoi) {
+                product.push(spmoi);
+                document.getElementById('chucnang').innerHTML = show();
+            }
+        }
+
+        function edit() {
+            var vitri = prompt("Nhập vào vị trí cần sửa:");
+            var newname = prompt("Nhập vào tên sản phẩm mới:");
+            var index = parseInt(vitri) - 1;
+            if (!isNaN(index) && index >= 0 && index < product.length) {
+                product[index] = newname;
+                document.getElementById('chucnang').innerHTML = show();
+            } else {
+                alert("Vị trí không hợp lệ!");
+            }
+        }
+
+        function del() {
+            var vitri = prompt("Nhập vào vị trí cần xóa:");
+            var index = parseInt(vitri) - 1;
+            if (!isNaN(index) && index >= 0 && index < product.length) {
+                product.splice(index, 1);
+                document.getElementById('chucnang').innerHTML = show();
+            } else {
+                alert("Vị trí không hợp lệ!");
+            }
+        }
+        document.getElementById('chucnang').innerHTML = show();
+    </script>
+
+</body>
+
+</html>

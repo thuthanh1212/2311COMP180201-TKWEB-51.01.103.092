@@ -1,0 +1,22 @@
+body{
+    text-align:center;
+    background-color: orange;
+}
+h1{
+    background-color: plum;
+    color:red;
+    
+}
+.div1{
+    background-color:lightblue;
+    color:blue;
+}
+.div2{
+    background-color:yellow;
+    color:brown;
+
+}
+.div3{
+    background-color:pink;
+    color:red;
+}

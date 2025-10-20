@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduce Myseft</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        body {
+            font-size: 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url(/pictures/sp.jpg);
+            background-size: cover;
+            background-position: center;
+            filter: blur(3px);
+            z-index: -1;
+        }
+
+        p::first-letter {
+            font-weight: bold;
+            font-size: 30px;
+        }
+
+        @media screen {
+            .header {
+                text-align: center;
+                display: grid;
+                grid-template-columns: 100%;
+            }
+
+            .content {
+                display: grid;
+                grid-template-columns: 20% 80%;
+                height: 300px;
+            }
+
+            .footer {
+                text-align: center;
+                display: grid;
+                grid-template-columns: 100%;
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                text-align: center;
+            }
+
+            .col {
+                grid-column: 1 /-1;
+                ;
+                display: grid;
+                grid-template-columns: 100%;
+                grid-template-rows: 10% 90%;
+                height: 100vp;
+            }
+
+            .row1 {
+                text-align: left;
+
+                line-height: 0px;
+            }
+
+            .row2 {
+                text-align: left;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <p><b>Chào mừng đến với trang web của tôi</b></p>
+        </div>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"><img src="/pictures/logo.jpg " width="90"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="trangchu.html">Trang chủ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="khht.html">Kế hoạch</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="sothich.html">Sở thích</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="lienhe.html"> Liên hệ </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <br>
+        <div class="content">
+            <div class="col">
+                <div class="row1">
+                    <p>Trang web về bản thân</p>
+                </div>
+                <div class="row2">
+                    <p>Họ và tên: Bùi Thanh Thư.
+                        <br>
+                        Tuổi:17.
+                        <br>
+                        Ngày sinh: 15/12/2007.
+                        <br>
+                        Điện thoại: 0345841178.
+                        <br>
+                        Địa chỉ: số 6, Dương Văn Dương, phường Sơn Kỳ, quận Tân Phú, Thành phố Hồ Chí Minh.
+                        <br>
+                        Email:thanhthubui032@gmail.com.
+                        <br>
+                        Đây là trang web nói về kế hoạch học tập của tôi ở học kì 1 năm học 2025-2026 ở ngành sư phạm
+                        tin học lớp SPTIN.A. Trang web này cũng giới thiệu một số sở thích của cá nhân tôi cũng như
+                        phương thức liên hệ. Nếu có bất cứ ý kiến nào xin hãy liên hệ với tôi qua thông tin ở trang liên
+                        hệ
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            <p>Bản quyền thuộc về thuthanhbui<br>Cảm ơn bạn dã dành thời gian xem. </p>
+        </div>
+    </div>
+</body>
+
+</html>

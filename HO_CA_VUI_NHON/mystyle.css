@@ -1,0 +1,372 @@
+#shark {
+    position: absolute;
+    width: 500px;
+    animation-name: shark;
+    animation-duration: 15s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes shark {
+    0% {
+        left: -150px;
+        top: 300px;
+        transform: scaleX(1);
+    }
+
+    49% {
+        left: 100vw;
+        top: 300px;
+        transform: scaleX(1);
+    }
+
+    50% {
+        left: 100vw;
+        top: 300px;
+        transform: scaleX(-1);
+    }
+
+    99% {
+        left: -150px;
+        top: 300px;
+        transform: scaleX(-1);
+    }
+
+    100% {
+        left: -150px;
+        top: 300px;
+        transform: scaleX(1);
+    }
+}
+
+#diver1 {
+    position: absolute;
+    width: 500px;
+    animation-name: diver1;
+    animation-duration: 30s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes diver1 {
+    0% {
+        left: -150px;
+        top: 150px;
+        transform: scaleX(1);
+    }
+
+    49% {
+        left: 100vw;
+        top: 150px;
+        transform: scaleX(1);
+    }
+
+    50% {
+        left: 100vw;
+        top: 150px;
+        transform: scaleX(-1);
+    }
+
+    99% {
+        left: -150px;
+        top: 150px;
+        transform: scaleX(-1);
+    }
+
+    100% {
+        left: -150px;
+        top: 150px;
+        transform: scaleX(1);
+    }
+}
+
+#diver2 {
+    position: absolute;
+    width: 400px;
+    animation-name: diver2;
+    animation-duration: 30s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes diver2 {
+    0% {
+        left: 100vw;
+        top: 220px;
+        transform: scaleX(-1);
+    }
+
+    49% {
+        left: -150px;
+        top: 220px;
+        transform: scaleX(-1);
+    }
+
+    50% {
+        left: -150px;
+        top: 220px;
+        transform: scaleX(1);
+    }
+
+    99% {
+        left: 100vw;
+        top: 220px;
+        transform: scaleX(1);
+    }
+
+    100% {
+        left: 100vw;
+        top: 220px;
+        transform: scaleX(-1);
+    }
+}
+
+#diver3 {
+    position: absolute;
+    width: 450px;
+    animation-name: diver3;
+    animation-duration: 30s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes diver3 {
+    0% {
+        left: -150px;
+        top: 300px;
+        transform: scaleX(1);
+    }
+
+    49% {
+        left: 100vw;
+        top: 320px;
+        transform: scaleX(1);
+    }
+
+    50% {
+        left: 100vw;
+        top: 320px;
+        transform: scaleX(-1);
+    }
+
+    99% {
+        left: -150px;
+        top: 300px;
+        transform: scaleX(-1);
+    }
+
+    100% {
+        left: -150px;
+        top: 300px;
+        transform: scaleX(1);
+    }
+}
+
+#turtle {
+    position: absolute;
+    width: 300px;
+    animation-name: turtle;
+    animation-duration: 50s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes turtle {
+    0% {
+        left: 100vw;
+        top: 400px;
+        transform: scaleX(-1);
+    }
+
+    49% {
+        left: -200px;
+        top: 420px;
+        transform: scaleX(-1);
+    }
+
+    50% {
+        left: -200px;
+        top: 420px;
+        transform: scaleX(1);
+    }
+
+    99% {
+        left: 100vw;
+        top: 400px;
+        transform: scaleX(1);
+    }
+
+    100% {
+        left: 100vw;
+        top: 400px;
+        transform: scaleX(-1);
+    }
+}
+
+#goldfish {
+    position: absolute;
+    width: 300px;
+    animation-name: goldfish;
+    animation-duration: 25s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes goldfish {
+    0% {
+        left: -150px;
+        top: 100px;
+        transform: scaleX(1);
+    }
+
+    49% {
+        left: 100vw;
+        top: 120px;
+        transform: scaleX(1);
+    }
+
+    50% {
+        left: 100vw;
+        top: 320px;
+        transform: scaleX(-1);
+    }
+
+    99% {
+        left: -150px;
+        top: 300px;
+        transform: scaleX(-1);
+    }
+
+    100% {
+        left: -150px;
+        top: 400px;
+        transform: scaleX(1);
+    }
+}
+
+#faintschool2 {
+    position: absolute;
+    width: 400px;
+    left: 200px;
+    animation-name: faintschool;
+    animation-duration: 20s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes faintschool {
+    0% {
+        bottom: 0;
+        opacity: 0;
+        transform: translateX(0);
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    80% {
+        transform: translateX(10px);
+        opacity: 1;
+    }
+
+    100% {
+        bottom: 700px;
+        opacity: 0;
+        transform: translateX(-10px);
+    }
+}
+
+#faintschool {
+    position: absolute;
+    width: 400px;
+    right: 200px;
+    animation-name: faintschool;
+    animation-duration: 30s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes faintschool {
+    0% {
+        bottom: 0;
+        opacity: 0;
+        transform: translateX(0);
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    80% {
+        transform: translateX(10px);
+        opacity: 1;
+    }
+
+    100% {
+        bottom: 700px;
+        opacity: 0;
+        transform: translateX(-10px);
+    }
+}
+
+#change-bg {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 10px 16px;
+    background: rgba(255, 255, 255, 0.7);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#change-bg:hover {
+    background: rgba(255, 255, 255, 1);
+}
+
+body {
+    background-image: url('/HO_CA_VUI_NHON/images/bg4.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100%;
+    margin: 0;
+}
+
+html {
+    height: 100%;
+    margin: 0;
+}
+
+.aquarium {
+    height: 100vh;
+}
+
+#controls {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 10;
+    display: flex;
+    gap: 10px;
+}
+
+#toggle-music {
+    position: absolute;
+    top: 20px;
+    right: 150px;
+    padding: 10px 16px;
+    background: rgba(255, 255, 255, 0.7);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#toggle-music:hover {
+    background: rgba(255, 255, 255, 1);
+}

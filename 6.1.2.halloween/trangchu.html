@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang chủ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <style>
+        .container1 {
+            display: grid;
+            grid-template-rows: 20% 75% 5%;
+        }
+
+        .container2 {
+            display: grid;
+            grid-template-columns: 50% 50%;
+            margin-top: 20px;
+        }
+
+        body {
+            background-image: url(/6.1.2.halloween/images/bg.webp);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 100%;
+            margin: 0;
+        }
+
+        html {
+            height: 100%;
+            margin: 0;
+        }
+
+        p {
+            color: red;
+            font-size: 1.5em;
+            font-family: "Creepster", cursive;
+        }
+
+        img {
+            width: 100px;
+        }
+
+        .halloween-title {
+            position: relative;
+            text-align: center;
+            margin-top: 50px;
+            color: orange;
+            text-shadow: 4px 4px 8px black;
+            font-family: "Creepster", cursive;
+        }
+
+        .halloween-title h1 {
+            font-size: 80px;
+            margin: 0;
+            padding: 40px 0;
+        }
+
+        .halloween-title .icon {
+            position: absolute;
+            width: 100px;
+            transition: transform 0.3s ease;
+        }
+
+        .halloween-title .icon:hover {
+            transform: scale(1.2) rotate(10deg);
+        }
+
+        .icon1 {
+            top: 0;
+            left: 5%;
+        }
+
+        .icon2 {
+            top: 0;
+            right: 5%;
+        }
+
+        .icon4 {
+            top: 100%;
+            left: 0;
+        }
+
+        .icon5 {
+            bottom: 0;
+            right: 10%;
+        }
+
+        .icon3 {
+            bottom: 0;
+            left: 10%;
+        }
+
+        .footer {
+            font-family: "Creepster", cursive;
+        }
+
+        a {
+            text-decoration: none;
+            color: red;
+        }
+
+        a:hover {
+            color: orange;
+        }
+
+        .bat {
+            width: 50px;
+            margin: 11px;
+        }
+
+        nav.navbar {
+            background-color: transparent !important;
+            box-shadow: none !important;
+        }
+
+        #toggle-music {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            padding: 10px 16px;
+            background: rgba(255, 255, 255, 0.7);
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container1">
+        <div class="row">
+            <nav class="row navbar navbar-expand-lg bg-light">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#"><img src="/6.1.2.halloween/images/Iconcreme-Halloween-Bat.512.png"
+                            class="bat"></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="trangchu.html"><b
+                                        style="color:white;">Trang chủ</b></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="lienhe.html" style="color:white;">Liên hệ</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="dangkylehoi.html" style="color:white;">Đăng ký</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="giohang.html" style="color:white;">Giỏ hàng</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <div class="container2">
+            <div class="left">
+                <p><b>Lịch sử Halloween bắt nguồn từ lễ hội Samhain của người Celt cổ đại cách đây hơn 2.000 năm, đánh
+                        dấu
+                        kết thúc mùa hè và năm mới, tin rằng ranh giới thế giới người sống và người chết mỏng manh. Khi
+                        đạo
+                        Kitô giáo lan rộng, đêm 31/10 trở thành All Hallows' Eve (đêm trước Lễ Các Thánh), rồi rút gọn
+                        thành
+                        Halloween. Lễ hội phát triển thành Halloween hiện đại nhờ người Ireland nhập cư vào Mỹ, dần trở
+                        thành ngày hội hóa trang và vui chơi cộng đồng với các hoạt động "trick-or-treat" (cho kẹo hay
+                        bị
+                        ghẹo).</b> </p>
+            </div>
+            <div class="right">
+                <div class="halloween-title">
+                    <img src="/6.1.2.halloween/images/Iconcreme-Halloween-Cat.512.png" class="icon icon1">
+                    <img src="/6.1.2.halloween/images/Iconcreme-Halloween-Home.512.png" class="icon icon2">
+                    <img src="/6.1.2.halloween/images/Iconcreme-Halloween-Mummy.512.png" class="icon icon3">
+                    <h1>Halloween Festival</h1>
+                    <img src="/6.1.2.halloween/images/Iconcreme-Halloween-Pumpkin.512.png" class="icon icon4">
+                    <img src="/6.1.2.halloween/images/Iconcreme-Halloween-Twitter.512.png" class="icon icon5">
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    <div class="footer" style="text-align: center; margin-top: 5%;">
+        <a href="dangkylehoi.html">
+            Hãy đăng ký ngay
+        </a>
+    </div>
+    <button id="toggle-music" onclick="toggleMusic()">Phát nhạc</button>
+    <script>
+        const music = new Audio("images/di.mp3");
+        music.loop = true;
+
+        let isPlaying = false;
+
+        function toggleMusic() {
+            const btn = document.getElementById("toggle-music");
+            if (isPlaying) {
+                music.pause();
+                btn.textContent = "Phát nhạc";
+            } else {
+                music.play();
+                btn.textContent = "Tạm dừng";
+            }
+            isPlaying = !isPlaying;
+        }
+    </script>
+
+</body>
+
+</html>

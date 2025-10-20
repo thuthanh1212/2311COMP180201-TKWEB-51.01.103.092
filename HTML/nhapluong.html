@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nhập lương</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="/HTML/images/apple.png"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="payroll.html">Bảng lương</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nhapluong.html">Nhập lươnng</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Khác
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+        </div>
+    </nav>
+    
+    <div class="container-fluid">
+    <div class="card ">
+        <div class="card-header">
+           <i class="bi-pencil-square"></i> NHẬP LƯƠNG THÁNG 12
+        </div>
+    <form class="row g-3">
+  <div class="col-md-6">
+    <label for="inputMaNV" class="form-label">Mã nhân viên</label>
+    <input type="text" class="form-control" id="inputMaNV" placeholder="Nhập mã nhân viên">
+  </div>
+  <div class="col-md-6">
+    <label for="inputHoten" class="form-label">Họ và tên</label>
+    <input type="text" class="form-control" id="inputHoten" placeholder="Nhập họ và tên">
+  </div>
+  <div class="col-6">
+    <label for="inputClub" class="form-label">Câu lạc bộ</label>
+     <select id="inputClub" class="form-select">
+      <option selected>Đà Nẵng</option>
+      <option>Thành Phố Hồ Chí Minh</option>
+      <option>Vĩnh Long</option>
+    </select>
+  </div>
+  <div class="col-6">
+    <label for="inputLuong" class="form-label">Lương</label>
+    <input type="text" class="form-control" id="inputLuong" placeholder="Nhập lương cầu thủ">
+  </div>
+  <div class="col-md-6">
+    <label for="inputThuong" class="form-label">Thưởng</label>
+    <input type="text" class="form-control" id="inputThuong"  placeholder="Nhập tiền thưởng">
+  </div>
+  <div class="col-md-6">
+    <label for="inputphucap" class="form-label">Phụ cấp</label>
+        <input type="text" class="form-control" id="inputphucap"  placeholder="Nhập phụ cấp(nếu có)">
+  </div>
+  <div class="col-md-12">
+    <label for="inputGhichu" class="form-label">Ghi chú</label>
+    <input type="text" class="form-control" id="inputGhichu" placeholder="Nhập ghi chú - nếu có ">
+  </div>
+  <div class="col-1">
+    <button type="submit" class="btn btn-primary"> <i class="bi bi-save"></i>Lưu</button>
+  </div>
+  <div class="col-6">
+    <button type="submit" style="background-color: red;" class="btn btn-primary"> <i class="bi bi-x-square"></i> Huỷ</button>
+  </div>
+   <div class="card-footer text-body-secondary">
+            Vui lòng nhập thông tin lương của cầu thủ
+        </div>
+</form>
+</div>
+</body>
+</html>

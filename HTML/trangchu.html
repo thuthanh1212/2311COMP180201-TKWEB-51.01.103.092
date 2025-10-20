@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @media (max-width:767px){
+            .content{
+                display:grid;
+                grid-template-columns: 100%;
+            }
+        }
+        @media screen {
+            .header{
+        text-align:center;
+        border: 1px solid blue;
+        display:grid;
+        grid-template-columns: 100%;
+       }
+       .menu{
+        text-align: center;
+        display:grid;
+        grid-template-columns: 100%;
+        border: 1px solid red;
+       }
+       .content{
+        border:1px;
+        display:grid;
+        text-align: center;
+        grid-template-columns: 20% 60% 20%;
+        height:300px;
+       }
+       .col1{
+        border:1px solid red;
+       }
+       .col2{
+        border: 1px solid blue;
+       }
+       .footer{
+        text-align: center;
+        border:1px solid blue;
+        display:grid;
+        grid-template-columns: 100%;
+       }
+        }
+       .header{
+        text-align:center;
+        border: 1px solid blue;
+        display:grid;
+        grid-template-columns: 100%;
+       }
+       .menu{
+        text-align: center;
+        display:grid;
+        grid-template-columns: 100%;
+        border: 1px solid red;
+       }
+       .content{
+        border:1px;
+        display:grid;
+        text-align: center;
+        grid-template-columns: 20% 60% 20%;
+        height:300px;
+       }
+       .col1{
+        border:1px solid red;
+       }
+       .col2{
+        border: 1px solid blue;
+       }
+       .footer{
+        text-align: center;
+        border:1px solid blue;
+        display:grid;
+        grid-template-columns: 100%;
+       }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <p>Header</p>
+        </div>
+    <div class="menu">
+        <p>Navigation Menu</p>
+    </div>
+    <div class="content">
+        <div class="col1">
+            <p>Content </p>
+        </div>
+        <div class="col2">
+            <p>Main content</p>
+        </div>
+        <div class="col1">
+            <p>Content</p>
+        </div>
+    </div>
+    <div class="footer">
+        <p>Footer</p>
+    </div>
+    </div>
+</body>
+</html>
